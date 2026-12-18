@@ -1,0 +1,14 @@
+name: Proponer una mejora
+description: Sugiere una nueva función
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría ver en Keeper?
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: ¿Qué problema resolvería?
