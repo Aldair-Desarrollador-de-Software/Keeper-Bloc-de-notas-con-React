@@ -9,7 +9,7 @@
 
 Aplicación web para crear, organizar y buscar notas rápidas. Rápida, accesible, con modo oscuro y **sin servidor**: tus notas se guardan en tu navegador.
 
-**[Ver demo en vivo](https://aldair-desarrollador-de-software.github.io/Block-Notas/)**
+**[Ver demo en vivo](https://aldair-desarrollador-de-software.github.io/Keeper-Bloc-de-notas-con-React/)**
 
 | Tema claro | Tema oscuro |
 |---|---|
